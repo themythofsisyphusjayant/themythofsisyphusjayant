@@ -1,9 +1,9 @@
 <div align="center">
 
-![Jayant Dubey — Building the stack myself](docs/banner.png?v=2)
+![Jayant Dubey — Pixel Studio](assets/pixel-studio.svg)
 
 [![Qasida v2.3.0](https://img.shields.io/badge/Qasida-v2.3.0-C08A7E?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/releases/tag/v2.3.0)
-[![PyPI](https://img.shields.io/pypi/v/qasida.svg?style=flat-square&color=B08D57)](https://pypi.org/project/qasida/)
+[![PyPI](https://img.shields.io/pypi/v/qasida.svg?style=flat-square&color=2ea043)](https://pypi.org/project/qasida/)
 [![Compiler: self-hosted](https://img.shields.io/badge/compiler-self--hosted-9CAF88?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B08D57?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/blob/main/LICENSE)
 
@@ -15,10 +15,10 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=white) ![Qasida](https://img.shields.io/badge/Qasida-B08D57?style=flat-square) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-![Jayant's GitHub stats](https://github-readme-stats.vercel.app/api?username=themythofsisyphusjayant&show_icons=true&bg_color=2B2622&title_color=B08D57&text_color=FAF6F0&icon_color=C08A7E&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=themythofsisyphusjayant&layout=compact&bg_color=2B2622&title_color=B08D57&text_color=FAF6F0&hide_border=true)
+![Jayant's GitHub stats](https://github-readme-stats.vercel.app/api?username=themythofsisyphusjayant&show_icons=true&bg_color=0d2114&title_color=7ee787&text_color=c9d1d9&icon_color=ffa657&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=themythofsisyphusjayant&layout=compact&bg_color=0d2114&title_color=7ee787&text_color=c9d1d9&hide_border=true)
 
-![GitHub streak](https://streak-stats.demolab.com/?user=themythofsisyphusjayant&background=2B2622&ring=B08D57&fire=C08A7E&currStreakNum=FAF6F0&sideNums=FAF6F0&sideLabels=FAF6F0&dates=FAF6F0&currStreakLabel=FAF6F0&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com/?user=themythofsisyphusjayant&background=0d2114&ring=2ea043&fire=ffa657&currStreakNum=7ee787&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&currStreakLabel=7ee787&hide_border=true)
 
 ![3D contribution graph](profile-3d-contrib/profile-green-animate.svg)
 
@@ -26,7 +26,7 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ---
 
-## NOW
+## ▚ NOW
 
 - **Qasida libs-only sprint week** (21–27 Nov) — standard library only, OS track paused. Top-500 catalogue: **HAVE 393 / 500 (78.6%)** as of 25 Nov.
 - **Fix 1, Fix 2 and Fix 3 landed (21 Nov)** — safe mode now ties or beats C on every quant benchmark (see Results).
@@ -35,13 +35,13 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ---
 
-## EDUCATION
+## ▚ EDUCATION
 
 19 · First-year B.Tech, Computer Science & Engineering · BS Computer Science, University of the People
 
 ---
 
-## RESEARCH INTERESTS
+## ▚ RESEARCH INTERESTS
 
 - **Multi-agent systems** — agents that communicate through different conventions disagree in ways scalar trust scores cannot fix; the interesting question is how beliefs should be decoded, not how much to weight them.
 - **Bayesian inference** — principled reasoning under uncertainty, applied to aggregating evidence from heterogeneous, unreliable sources.
@@ -50,7 +50,7 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ---
 
-## FEATURED WORK
+## ▚ FEATURED WORK
 
 | PROJECT | WHAT IT IS | STATUS / RESULT |
 |---|---|---|
@@ -63,13 +63,13 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ---
 
-## OPEN SOURCE
+## ▚ OPEN SOURCE
 
 First merged contribution: **[scikit-learn #35423](https://github.com/scikit-learn/scikit-learn/pull/35423)** — merged 23 Nov 2026. Eleven pull requests open across CPython (#162076–#162078), pytest (#15401), pandas (#72161, #72162), gensim (#3682), catboost (#3260, #3261) and seaborn (#4038, #4039).
 
 ---
 
-## RESULTS
+## ▚ RESULTS
 
 ### QASIDA VS C — QUANT BENCHMARKS
 
@@ -106,7 +106,7 @@ The 44M Stage-0 run on TinyStories does **not** show extrapolation gains: evalua
 
 ---
 
-## MANUSCRIPTS
+## ▚ MANUSCRIPTS
 
 These are manuscripts hosted on GitHub, not peer-reviewed publications.
 
@@ -115,7 +115,7 @@ These are manuscripts hosted on GitHub, not peer-reviewed publications.
 
 ---
 
-## SKILLS
+## ▚ SKILLS
 
 | AREA | |
 |---|---|
@@ -132,4 +132,4 @@ Contact: [dubeymaya153@gmail.com](mailto:dubeymaya153@gmail.com) · [Kaggle](htt
 
 </div>
 
-![Profile views](https://komarev.com/ghpvc/?username=themythofsisyphusjayant&color=B08D57&style=flat-square&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=themythofsisyphusjayant&color=2ea043&style=flat-square&label=Profile+views)
