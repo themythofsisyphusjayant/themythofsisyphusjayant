@@ -1,135 +1,115 @@
 <div align="center">
 
-![Jayant Dubey — Building the stack myself](docs/banner.png?v=2)
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · themythofsisyphusjayant</sub></p>
+<h1>JAYANT DUBEY</h1>
+<h2>Backend or systems engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-[![Qasida v2.3.0](https://img.shields.io/badge/Qasida-v2.3.0-C08A7E?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/releases/tag/v2.3.0)
-[![PyPI](https://img.shields.io/pypi/v/qasida.svg?style=flat-square&color=B08D57)](https://pypi.org/project/qasida/)
-[![Compiler: self-hosted](https://img.shields.io/badge/compiler-self--hosted-9CAF88?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-)
-[![License: MIT](https://img.shields.io/badge/License-MIT-B08D57?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/blob/main/LICENSE)
-
+<p><a href="https://github.com/themythofsisyphusjayant">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/271153438?u=4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20&amp;v=4" width="180" alt="JAYANT DUBEY GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-I work on multi-agent systems, Bayesian inference, small language models, and hardware built from zero. The through-line is measurement — claims in my projects are backed by runs, with the negative results reported alongside the positive ones.
+<h2>What teams can evaluate quickly</h2>
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python · Go · Verilog</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>16 repositories · 13 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>772 contributions · 90 active days</p></td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=white) ![Qasida](https://img.shields.io/badge/Qasida-B08D57?style=flat-square) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-![Jayant's GitHub stats](https://github-readme-stats.vercel.app/api?username=themythofsisyphusjayant&show_icons=true&bg_color=2B2622&title_color=B08D57&text_color=FAF6F0&icon_color=C08A7E&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=themythofsisyphusjayant&layout=compact&bg_color=2B2622&title_color=B08D57&text_color=FAF6F0&hide_border=true)
+<h2>Proof at a glance</h2>
 
-![GitHub streak](https://streak-stats.demolab.com/?user=themythofsisyphusjayant&background=2B2622&ring=B08D57&fire=C08A7E&currStreakNum=FAF6F0&sideNums=FAF6F0&sideLabels=FAF6F0&dates=FAF6F0&currStreakLabel=FAF6F0&hide_border=true)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>16</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>13</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>772</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-![3D contribution graph](profile-3d-contrib/profile-green-animate.svg)
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=themythofsisyphusjayant"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="JAYANT DUBEY GitHub proof metrics" />
+</picture></a>
+</p>
 
-</div>
+<h2>Selected work</h2>
 
----
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&repos=themythofsisyphusjayant%2FTECHNICAL-STORYTELLING--JAYANT-BRAIN-%2Cthemythofsisyphusjayant%2FMOON-OS%2Cthemythofsisyphusjayant%2FBLACK-MOON-OS-%2Cthemythofsisyphusjayant%2FBIG-32&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&repos=themythofsisyphusjayant%2FTECHNICAL-STORYTELLING--JAYANT-BRAIN-%2Cthemythofsisyphusjayant%2FMOON-OS%2Cthemythofsisyphusjayant%2FBLACK-MOON-OS-%2Cthemythofsisyphusjayant%2FBIG-32&v=recruiter-projects-1&mode=dark" width="100%" alt="JAYANT DUBEY selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/themythofsisyphusjayant/TECHNICAL-STORYTELLING--JAYANT-BRAIN-">TECHNICAL-STORYTELLING--JAYANT-BRAIN-</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/themythofsisyphusjayant/TECHNICAL-STORYTELLING--JAYANT-BRAIN-">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-## NOW
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/themythofsisyphusjayant/MOON-OS">MOON-OS</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/themythofsisyphusjayant/BLACK-MOON-OS-">BLACK-MOON-OS-</a></h3><p>A selected public project.</p><p><sub>Shell · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/themythofsisyphusjayant/BIG-32">BIG-32</a></h3><p>A selected public project.</p><p><sub>Verilog · ⭐ 1</sub></p></td>
+</tr>
+</table>
 
-- **Qasida libs-only sprint week** (21–27 Nov) — standard library only, OS track paused. Top-500 catalogue: **HAVE 393 / 500 (78.6%)** as of 25 Nov.
-- **Fix 1, Fix 2 and Fix 3 landed (21 Nov)** — safe mode now ties or beats C on every quant benchmark (see Results).
-- **big32 Step 34** — the boot probe ran to its 500M-cycle cap on 23 Nov: healthy, no panic, no shell prompt yet; the stall question is still open.
-- **First merged open-source contribution** — scikit-learn #35423, merged 23 Nov (see Open Source).
+<h2>Technical toolkit</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="JAYANT DUBEY technology stack" />
+</picture>
+</p>
 
-## EDUCATION
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>52% of public code</sub></td>
+<td width="20%" align="center"><strong>Go</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>Verilog</strong><br /><sub>11% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>Assembly</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
 
-19 · First-year B.Tech, Computer Science & Engineering · BS Computer Science, University of the People
+<h2>Consistency signal</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=themythofsisyphusjayant&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F271153438%3Fu%3D4c6d4981e4a3a9a2c8b28e4113238e86d1b31a20%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="JAYANT DUBEY contribution activity" />
+</picture>
+</p>
 
-## RESEARCH INTERESTS
+<hr />
 
-- **Multi-agent systems** — agents that communicate through different conventions disagree in ways scalar trust scores cannot fix; the interesting question is how beliefs should be decoded, not how much to weight them.
-- **Bayesian inference** — principled reasoning under uncertainty, applied to aggregating evidence from heterogeneous, unreliable sources.
-- **Language models** — small recurrent models built and trained from scratch, with the emphasis on what actually improves them: test-time compute, loop depth, and honest negative results.
-- **Hardware from zero** — a CPU, its firmware, and its operating system built by hand, because owning the whole stack removes hidden assumptions about what the machine underneath is doing.
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/themythofsisyphusjayant">GitHub</a></td>
+</tr>
+</table>
 
----
-
-## FEATURED WORK
-
-| PROJECT | WHAT IT IS | STATUS / RESULT |
-|---|---|---|
-| **[Qasida](https://github.com/themythofsisyphusjayant/RED-MOON-)** | A programming language built from scratch: static types, no null, immutable by default, checked arithmetic | v2.3.0 (16 Nov 2026), [on PyPI](https://pypi.org/project/qasida/) (`pip install qasida`). The compiler is self-hosting — it compiles itself — and has been the default since 11 Nov 2026. Native, WASM, and RISC-V backends; 30 registry packages; Top-500 catalogue HAVE 393/500 (78.6%, 25 Nov 2026). |
-| **[big32](https://github.com/themythofsisyphusjayant/BIG-32)** | A 32-bit RISC-V CPU built from zero in Verilog: pipelined RV32IMA core, SBI firmware, device tree, CLINT, PLIC, virtio block | Linux 6.6.52 boots in simulation into early driver initialisation; the Step 34 probe ran to its 500M-cycle cap on 23 Nov 2026 — healthy, no panic, no shell prompt yet. Full boot to shell is work in progress. |
-| **[MOON-OS](https://github.com/themythofsisyphusjayant/MOON-OS)** | An operating system written entirely in Qasida, targeting big32, with no Linux anywhere | Kernel, scheduler, filesystem, shell, and GUI in progress; freestanding kernels run on big32. Unified kernel integrating all subsystems on one memory map. |
-| **[OpenMythos](https://github.com/themythofsisyphusjayant/OPENMYTHOS-RLM)** | A miniature recurrent language model built from scratch and trained on a single T4 | The 44M model trained on TinyStories; a 1.06B configuration is written, not yet trained. Key result: the 44M run is a reported negative result — extra loop depth at evaluation does not improve TinyStories loss (see below). |
-| **[Nyx](https://github.com/themythofsisyphusjayant/NYX-CRYSTAL-AI)** | A deterministic decision-intelligence simulator: a miniature society of agents debates a hard decision and produces a strategic forecast of risks and fragile assumptions | Same seed, same outcome. [Live demo](https://nyx-crystal-ai.lovable.app/) |
-| **[Black Moon OS](https://github.com/themythofsisyphusjayant/BLACK-MOON-OS-)** | An Arch-based Linux distribution with a macOS-style desktop, shipping JalOS, a teaching operating system written in Qasida | Bootable ISO built October 2026. |
-
----
-
-## OPEN SOURCE
-
-First merged contribution: **[scikit-learn #35423](https://github.com/scikit-learn/scikit-learn/pull/35423)** — merged 23 Nov 2026. Eleven pull requests open across CPython (#162076–#162078), pytest (#15401), pandas (#72161, #72162), gensim (#3682), catboost (#3260, #3261) and seaborn (#4038, #4039).
-
----
-
-## RESULTS
-
-### QASIDA VS C — QUANT BENCHMARKS
-
-Safe mode vs C, after Fix 1 and Fix 2 (21 Nov 2026). Ratio below 1 means Qasida is faster. Fix 1 closed the tick gap (a single checked add in the hot loop); Fix 2 closed matrix multiply (vectorised safe emit).
-
-| Benchmark | Qasida / C |
-|---|---:|
-| Matrix multiply | 0.44× |
-| Monte Carlo | 0.75× |
-| Black–Scholes | 0.92× |
-| Black–Scholes (call) | 0.94× |
-| Tick processing | 0.99× |
-| Order-book update | 1.06× |
-
-![Qasida vs C quant benchmarks](docs/qasida-benchmarks.png)
-
-*Qasida safe-mode runtime relative to C, after Fix 1 and Fix 2 (21 Nov 2026). The dashed line marks parity with C (1.00×); bars to its left run faster than C.*
-
-### RECURRENT SMALL LANGUAGE MODELS — LOOP-DEPTH SWEEP
-
-Perplexity vs number of loops at test time (trained depth: 4). Extra loops past the trained depth buy nothing.
-
-| Loops | 1 | 2 | 4 (trained) | 8 | 12 | 16 |
-|---|---|---|---|---|---|---|
-| Perplexity | 29.38 | 11.18 | 4.41 | 4.90 | 4.91 | 4.91 |
-
-![Loop-depth sweep: perplexity vs test-time loops](docs/loop-depth-sweep.png)
-
-*Perplexity vs test-time loop count (trained depth: 4 loops), from the [Recurrent Small Language Models](https://github.com/themythofsisyphusjayant/RECURRENT-SMALL-LMS) technical report. Extra loops past the trained depth buy nothing.*
-
-### OPENMYTHOS 44M — A NEGATIVE RESULT, REPORTED
-
-The 44M Stage-0 run on TinyStories does **not** show extrapolation gains: evaluation at loop depth 8 is significantly worse than at the trained depth. The extrapolation story now rests on the 1B loop-curriculum run, not on this result.
-
----
-
-## MANUSCRIPTS
-
-These are manuscripts hosted on GitHub, not peer-reviewed publications.
-
-- **[Provenance-Aware Belief Aggregation in Multi-Agent Communication Under Convention Heterogeneity](https://github.com/themythofsisyphusjayant/PROVENANCE-AWARE-BELIEF-AGGREGATION)** — a 17-page manuscript. When agents report through different communication conventions, weighting messages by source reliability answers the wrong question. This work proves structural limits of scalar trust weighting and introduces a Bayesian aggregator that decodes messages through inferred latent conventions. Headline runs over 190 seeds, fully reproducible.
-- **[Recurrent Small Language Models](https://github.com/themythofsisyphusjayant/RECURRENT-SMALL-LMS)** — a 22-page technical report. It measures whether recurrent transformers gain anything from running extra loops at test time: perplexity falls from 29.4 to 4.4 as loops go from 1 to 4, then flatlines — extra loops buy nothing. Results carry 95% bootstrap confidence intervals.
-
----
-
-## SKILLS
-
-| AREA | |
-|---|---|
-| **Languages** | Qasida · Python · C · Verilog |
-| **Systems** | RISC-V CPU design · Linux kernel boot · OS development (kernel, scheduler, filesystem, shell) |
-| **Machine learning** | PyTorch · training small language models · Bayesian inference · multi-agent systems |
-| **Tools** | Git · NumPy · LaTeX · Kaggle |
-
----
-
-<div align="center">
-
-Contact: [dubeymaya153@gmail.com](mailto:dubeymaya153@gmail.com) · [Kaggle](https://www.kaggle.com/arshhdubeyy) · [Instagram](https://www.instagram.com/harshhd.wivedii/) · [LinkedIn](https://www.linkedin.com/in/jayant-dubey-a8a438289/)
-
-</div>
-
-![Profile views](https://komarev.com/ghpvc/?username=themythofsisyphusjayant&color=B08D57&style=flat-square&label=Profile+views)
+<p align="center"><sub>JAYANT DUBEY · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=themythofsisyphusjayant">GitSkins</a></sub></p>
