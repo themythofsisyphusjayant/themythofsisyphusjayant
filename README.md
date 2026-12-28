@@ -2,7 +2,7 @@
 
 ![Jayant Dubey — Pixel Studio](assets/pixel-studio.svg)
 
-[![Qasida v2.3.0](https://img.shields.io/badge/Qasida-v2.3.0-C08A7E?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/releases/tag/v2.3.0)
+[![Qasida v3.0.0](https://img.shields.io/badge/Qasida-v3.0.0-C08A7E?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/releases/tag/v3.0.0)
 [![PyPI](https://img.shields.io/pypi/v/qasida.svg?style=flat-square&color=2ea043)](https://pypi.org/project/qasida/)
 [![Compiler: self-hosted](https://img.shields.io/badge/compiler-self--hosted-9CAF88?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B08D57?style=flat-square)](https://github.com/themythofsisyphusjayant/RED-MOON-/blob/main/LICENSE)
@@ -54,10 +54,10 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 | PROJECT | WHAT IT IS | STATUS / RESULT |
 |---|---|---|
-| **[Qasida](https://github.com/themythofsisyphusjayant/RED-MOON-)** | A programming language built from scratch: static types, no null, immutable by default, checked arithmetic | v2.3.0 (16 Nov 2026), [on PyPI](https://pypi.org/project/qasida/) (`pip install qasida`). The compiler is self-hosting — it compiles itself — and has been the default since 11 Nov 2026. Native, WASM, and RISC-V backends; 30 registry packages; Top-500 catalogue HAVE 393/500 (78.6%, 25 Nov 2026). |
-| **[big32](https://github.com/themythofsisyphusjayant/BIG-32)** | A 32-bit RISC-V CPU built from zero in Verilog: pipelined RV32IMA core, SBI firmware, device tree, CLINT, PLIC, virtio block | Linux 6.6.52 boots in simulation into early driver initialisation; the Step 34 probe ran to its 500M-cycle cap on 23 Nov 2026 — healthy, no panic, no shell prompt yet. Full boot to shell is work in progress. |
+| **[Qasida](https://github.com/themythofsisyphusjayant/RED-MOON-)** | A programming language built from scratch: static types, no null, immutable by default, checked arithmetic | v3.0.0 (27 Dec 2026), [on PyPI](https://pypi.org/project/qasida/) (`pip install qasida`). The compiler is self-hosting — it compiles itself — and has been the default since 11 Nov 2026. Native, WASM, and RISC-V backends; Top-500 catalogue HAVE 500/500 (26 Dec 2026); external-validation kit in `validation/`. |
+| **[big32](https://github.com/themythofsisyphusjayant/BIG-32)** | A 32-bit RISC-V CPU built from zero in Verilog: pipelined RV32IMA core, SBI firmware, device tree, CLINT, PLIC, virtio block | Linux boots in simulation to a shell prompt (`big32#`), Step 34 completed 25 Dec 2026 with zero panic; boot record in the repo. |
 | **[MOON-OS](https://github.com/themythofsisyphusjayant/MOON-OS)** | An operating system written entirely in Qasida, targeting big32, with no Linux anywhere | Kernel, scheduler, filesystem, shell, and GUI in progress; freestanding kernels run on big32. Unified kernel integrating all subsystems on one memory map. |
-| **[OpenMythos](https://github.com/themythofsisyphusjayant/OPENMYTHOS-RLM)** | A miniature recurrent language model built from scratch and trained on a single T4 | The 44M model trained on TinyStories; a 1.06B configuration is written, not yet trained. Key result: the 44M run is a reported negative result — extra loop depth at evaluation does not improve TinyStories loss (see below). |
+| **[OpenMythos](https://github.com/themythofsisyphusjayant/OPENMYTHOS-RLM)** | A miniature recurrent language model — own implementation of the recurrent-block (OpenMythos-style) architecture, trained on a single T4 | The 44M model trained on TinyStories; a 1.06B configuration is written, not yet trained. Key result: the 44M run is a reported negative result — extra loop depth at evaluation does not improve TinyStories loss (see below). |
 | **[Nyx](https://github.com/themythofsisyphusjayant/NYX-CRYSTAL-AI)** | A deterministic decision-intelligence simulator: a miniature society of agents debates a hard decision and produces a strategic forecast of risks and fragile assumptions | Same seed, same outcome. [Live demo](https://nyx-crystal-ai.lovable.app/) |
 | **[Black Moon OS](https://github.com/themythofsisyphusjayant/BLACK-MOON-OS-)** | An Arch-based Linux distribution with a macOS-style desktop, shipping JalOS, a teaching operating system written in Qasida | Bootable ISO built October 2026. |
 
@@ -65,7 +65,7 @@ I work on multi-agent systems, Bayesian inference, small language models, and ha
 
 ## ▚ OPEN SOURCE
 
-First merged contribution: **[scikit-learn #35423](https://github.com/scikit-learn/scikit-learn/pull/35423)** — merged 23 Nov 2026. Eleven pull requests open across CPython (#162076–#162078), pytest (#15401), pandas (#72161, #72162), gensim (#3682), catboost (#3260, #3261) and seaborn (#4038, #4039).
+First merged contribution: **[scikit-learn #35423](https://github.com/scikit-learn/scikit-learn/pull/35423)** — merged 23 Nov 2026. Nine pull requests open across CPython (#162076–#162078), pandas (#72161), gensim (#3682), catboost (#3260, #3261) and seaborn (#4038, #4039), checked 28 Dec 2026.
 
 ---
 
@@ -111,7 +111,7 @@ The 44M Stage-0 run on TinyStories does **not** show extrapolation gains: evalua
 These are manuscripts hosted on GitHub, not peer-reviewed publications.
 
 - **[Provenance-Aware Belief Aggregation in Multi-Agent Communication Under Convention Heterogeneity](https://github.com/themythofsisyphusjayant/PROVENANCE-AWARE-BELIEF-AGGREGATION)** — a 17-page manuscript. When agents report through different communication conventions, weighting messages by source reliability answers the wrong question. This work proves structural limits of scalar trust weighting and introduces a Bayesian aggregator that decodes messages through inferred latent conventions. Headline runs over 190 seeds, fully reproducible.
-- **[Recurrent Small Language Models](https://github.com/themythofsisyphusjayant/RECURRENT-SMALL-LMS)** — a 22-page technical report. It measures whether recurrent transformers gain anything from running extra loops at test time: perplexity falls from 29.4 to 4.4 as loops go from 1 to 4, then flatlines — extra loops buy nothing. Results carry 95% bootstrap confidence intervals.
+- **[Recurrent Small Language Models](https://github.com/themythofsisyphusjayant/RECURRENT-SMALL-LMS)** — a 22-page technical report. It measures whether recurrent transformers gain anything from running extra loops at test time: perplexity falls from 29.4 to 4.4 as loops go from 1 to 4, then flatlines — extra loops buy nothing. Results carry 95% bootstrap confidence intervals. The repo holds the report and figure scripts; training code and checkpoints are not in the repo.
 
 ---
 
